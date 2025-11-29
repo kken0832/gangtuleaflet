@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>港途移民 - 香港移民方案一览 | Gangtu Immigration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#1E3A8A', // 深蓝
+                        brandGold: '#CA8A04', // 希望金
+                        brandWhite: '#FFFFFF', // 曦光白
+                        brandGray: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans SC"', '"Noto Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .no-print {
+                display: none;
+            }
+            /* Ensure the page fits on A4 */
+            @page {
+                margin: 0;
+                size: A4;
+            }
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800 antialiased">
+
+    <!-- Print/Action Bar (Visible only on screen) -->
+    <div class="fixed bottom-4 right-4 z-50 flex gap-2 no-print">
+        <button onclick="window.print()" class="bg-brandBlue text-white px-6 py-3 rounded-full shadow-lg hover:bg-blue-900 transition-all flex items-center gap-2 font-bold">
+            <i class="fas fa-print"></i> 打印 / 存为PDF
+        </button>
+    </div>
+
+    <!-- Main Container (A4 Ratio optimized for screen) -->
+    <div class="max-w-[210mm] mx-auto bg-white shadow-2xl min-h-[297mm] relative flex flex-col">
+        
+        <!-- Header / Cover Area -->
+        <header class="bg-brandBlue text-white pt-12 pb-10 px-8 relative overflow-hidden">
+            <!-- Decorative Background Element -->
+            <div class="absolute top-0 right-0 opacity-10 transform translate-x-10 -translate-y-10">
+                <i class="fas fa-building-columns text-[15rem]"></i>
+            </div>
+
+            <div class="relative z-10 flex justify-between items-start">
+                <div class="w-2/3">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-brandGold rounded-sm flex items-center justify-center text-white font-bold text-xl">港</div>
+                        <h2 class="text-2xl font-bold tracking-widest text-brandGold">港途移民</h2>
+                        <span class="text-xs text-blue-200 border-l border-blue-400 pl-3 tracking-wide uppercase">Gangtu Immigration Services</span>
+                    </div>
+                    <h1 class="text-4xl font-extrabold leading-tight mb-2">香港移民方案一览</h1>
+                    <p class="text-blue-200 text-lg font-light italic">Hong Kong Immigration Schemes Overview</p>
+                </div>
+                <div class="w-1/3 text-right flex flex-col justify-center h-full pt-4">
+                    <div class="inline-block bg-brandGold text-brandBlue px-4 py-1 font-bold text-sm mb-1 rounded-sm shadow-md">
+                        专业 • 诚信 • 高效
+                    </div>
+                    <div class="text-blue-100 text-xs">Professional • Reliable • Efficient</div>
+                </div>
+            </div>
+            
+            <!-- Hero Stripe -->
+            <div class="absolute bottom-0 left-0 w-full h-2 bg-brandGold"></div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-grow px-8 py-8">
+
+            <!-- Introduction -->
+            <div class="mb-6 border-l-4 border-brandGold pl-4">
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    为您精选五大主流移居香港途径，无论是高净值人士、顶尖人才、专业人士还是进修深造，港途移民都能为您量身定制最佳方案。
+                    <br>
+                    <span class="text-xs text-gray-400">Select the best pathway for you among the 5 major HK immigration schemes. Tailored solutions for investors, talents, and professionals.</span>
+                </p>
+            </div>
+
+            <!-- Comparison Table -->
+            <div class="overflow-hidden rounded-t-lg border border-gray-200 shadow-sm mb-8">
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-brandBlue text-white">
+                        <tr>
+                            <th class="py-3 px-2 font-semibold text-center w-[10%] bg-blue-900 border-r border-blue-800">项目<br><span class="text-[10px] opacity-70 font-normal">Scheme</span></th>
+                            <th class="py-3 px-2 font-semibold text-center w-[18%] border-r border-blue-400">投资移民<br><span class="text-[10px] opacity-70 font-normal">CIES</span></th>
+                            <th class="py-3 px-2 font-semibold text-center w-[18%] border-r border-blue-400">高才计划<br><span class="text-[10px] opacity-70 font-normal">TTPS</span></th>
+                            <th class="py-3 px-2 font-semibold text-center w-[18%] border-r border-blue-400">进修计划<br><span class="text-[10px] opacity-70 font-normal">Study (IANG)</span></th>
+                            <th class="py-3 px-2 font-semibold text-center w-[18%] border-r border-blue-400">专才计划<br><span class="text-[10px] opacity-70 font-normal">Professional (GEP)</span></th>
+                            <th class="py-3 px-2 font-semibold text-center w-[18%]">优才计划<br><span class="text-[10px] opacity-70 font-normal">QMAS</span></th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <!-- Row 1: Requirements -->
+                        <tr class="bg-white">
+                            <td class="py-3 px-2 font-bold text-brandBlue bg-blue-50 text-center border-r border-gray-200">
+                                申请<br>要求
+                                <div class="text-[9px] text-gray-400 font-normal mt-1">Requirements</div>
+                            </td>
+                            <td class="py-3 px-2 align-top text-xs border-r border-gray-100">
+                                <span class="font-bold text-brandGold block mb-1">3000万港元资产</span>
+                                + 外国国籍
+                                <div class="text-[9px] text-gray-400 mt-1 scale-90 origin-left">Assets ≥ HKD 30M + Foreign PR</div>
+                            </td>
+                            <td class="py-3 px-2 align-top text-xs border-r border-gray-100">
+                                年收入≥250万<br>或<br>全球百大毕业
+                                <div class="text-[9px] text-gray-400 mt-1 scale-90 origin-left">Income ≥ HKD 2.5M or Top 100 Uni Grad</div>
+                            </td>
+                            <td class="py-3 px-2 align-top text-xs border-r border-gray-100">
+                                修读一年<br>全日制硕士
+                                <div class="text-[9px] text-gray-400 mt-1 scale-90 origin-left">1-year Full-time Master's Degree</div>
+                            </td>
+                            <td class="py-3 px-2 align-top text-xs border-r border-gray-100">
+                                获香港公司聘用<br>(先获聘后申请)
+                                <div class="text-[9px] text-gray-400 mt-1 scale-90 origin-left">Job Offer Required</div>
+                            </td>
+                            <td class="py-3 px-2 align-top text-xs">
+                                综合/成就计分制<br>(无需先获聘)
+                                <div class="text-[9px] text-gray-400 mt-1 scale-90 origin-left">Points-based System</div>
+                            </td>
+                        </tr>
+
+                        <!-- Row 2: Work -->
+                        <tr class="bg-gray-50">
+                            <td class="py-3 px-2 font-bold text-brandBlue bg-blue-50 text-center border-r border-gray-200">
+                                工作<br>要求
+                                <div class="text-[9px] text-gray-400 font-normal mt-1">Work</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs text-gray-500 border-r border-gray-200">
+                                无
+                                <div class="text-[9px]">None</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs border-r border-gray-200">
+                                需匹配背景
+                                <div class="text-[9px] text-gray-400">Match Background</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs border-r border-gray-200">
+                                毕业后需工作
+                                <div class="text-[9px] text-gray-400">Work after Grad</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs border-r border-gray-200">
+                                <span class="text-brandGold font-bold">需雇主担保</span>
+                                <div class="text-[9px] text-gray-400">Employer Sponsored</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs">
+                                无强制要求
+                                <div class="text-[9px] text-gray-400">Not Mandatory</div>
+                            </td>
+                        </tr>
+
+                        <!-- Row 3: Family -->
+                        <tr class="bg-white">
+                            <td class="py-3 px-2 font-bold text-brandBlue bg-blue-50 text-center border-r border-gray-200">
+                                配偶<br>子女
+                                <div class="text-[9px] text-gray-400 font-normal mt-1">Family</div>
+                            </td>
+                            <td colspan="5" class="py-2 px-2 text-center text-brandBlue font-medium text-xs">
+                                <i class="fas fa-check-circle text-brandGold mr-1"></i> 配偶及18岁以下未婚子女均可随行
+                                <span class="text-gray-400 ml-2 text-[10px]">(Spouse & unmarried children under 18 allowed)</span>
+                            </td>
+                        </tr>
+
+                         <!-- Row 4: Renewal -->
+                         <tr class="bg-gray-50">
+                            <td class="py-3 px-2 font-bold text-brandBlue bg-blue-50 text-center border-r border-gray-200">
+                                续签<br>形式
+                                <div class="text-[9px] text-gray-400 font-normal mt-1">Renewal</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs border-r border-gray-200">
+                                维持投资
+                                <div class="text-[9px] text-gray-400">Maintain Inv.</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs border-r border-gray-200">
+                                有匹配工作
+                                <div class="text-[9px] text-gray-400">Employed</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs border-r border-gray-200">
+                                有工作即可
+                                <div class="text-[9px] text-gray-400">Employed</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs border-r border-gray-200">
+                                持续受雇
+                                <div class="text-[9px] text-gray-400">Cont. Employed</div>
+                            </td>
+                            <td class="py-3 px-2 text-center text-xs">
+                                证明与港联系
+                                <div class="text-[9px] text-gray-400">Proof of Link</div>
+                            </td>
+                        </tr>
+
+                        <!-- Row 5: PR -->
+                        <tr class="bg-white border-b-2 border-brandBlue">
+                            <td class="py-3 px-2 font-bold text-brandBlue bg-blue-50 text-center border-r border-gray-200">
+                                永居<br>路径
+                                <div class="text-[9px] text-gray-400 font-normal mt-1">Permanent</div>
+                            </td>
+                            <td colspan="5" class="py-3 px-2 text-center text-xs">
+                                均为：<span class="font-bold text-brandBlue">7年通常居住 (7 Years of Ordinary Residence)</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Service Promises Section -->
+            <div class="grid grid-cols-2 gap-6 mt-6">
+                
+                <!-- Left: 7 Year Follow Up -->
+                <div class="bg-blue-50 p-5 rounded-lg border border-blue-100 relative">
+                    <div class="absolute -top-3 -left-3 bg-brandGold text-white w-10 h-10 rounded-full flex items-center justify-center shadow-md">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="text-brandBlue font-bold text-lg mb-3 pl-6">
+                        7年紧密跟进服务
+                        <div class="text-xs font-normal text-gray-500 mt-0.5">7-Year Close Follow-up Service</div>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fas fa-file-contract text-brandGold mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">协助两次续签申请</span>
+                                <div class="text-[10px] text-gray-400">Visa Renewal Assistance (2 times)</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-id-card text-brandGold mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">永居资格咨询</span>
+                                <div class="text-[10px] text-gray-400">Permanent Residence Consultation</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-graduation-cap text-brandGold mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">子女升学规划</span>
+                                <div class="text-[10px] text-gray-400">Children's Education Planning</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-home text-brandGold mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">租房/购房协助</span>
+                                <div class="text-[10px] text-gray-400">Housing Assistance</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right: One-stop Service -->
+                <div class="bg-yellow-50 p-5 rounded-lg border border-yellow-100 relative">
+                    <div class="absolute -top-3 -left-3 bg-brandBlue text-white w-10 h-10 rounded-full flex items-center justify-center shadow-md">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="text-brandBlue font-bold text-lg mb-3 pl-6">
+                        一条龙服务
+                        <div class="text-xs font-normal text-gray-500 mt-0.5">One-stop Comprehensive Service</div>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fas fa-chart-line text-brandBlue mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">资产证明与核算</span>
+                                <div class="text-[10px] text-gray-400">Asset Proof & Calculation</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chart-pie text-brandBlue mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">投资组合配置</span>
+                                <div class="text-[10px] text-gray-400">Investment Portfolio Allocation</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-briefcase text-brandBlue mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">持续投资管理</span>
+                                <div class="text-[10px] text-gray-400">Ongoing Investment Management</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-gavel text-brandBlue mt-1 mr-2 text-xs"></i>
+                            <div>
+                                <span class="font-semibold">全程法律支持</span>
+                                <div class="text-[10px] text-gray-400">Full Legal Support</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer / Contact -->
+        <footer class="bg-brandBlue text-white py-6 mt-auto">
+            <!-- Contact Info removed as requested -->
+            
+            <!-- Bottom Bar -->
+            <div class="text-center text-[10px] text-blue-300 mt-4 border-t border-blue-800 pt-2 mx-8">
+                © 2024 Gangtu Immigration Services Limited. All Rights Reserved. 
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
